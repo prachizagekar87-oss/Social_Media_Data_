@@ -1,0 +1,20 @@
+Data Cleaning Process
+
+The initial step of the project involved inspecting the dataset to understand its structure, including the number of records, column names, and data types. The dataset was examined for inconsistencies such as duplicate records and missing values. Duplicate entries based on the user_id column were identified and removed to ensure that each user in the dataset was represented only once.
+
+Next, the dataset was checked for missing values across all columns. It was observed that the username column contained some null values. Instead of removing those rows, the missing values were replaced with a placeholder value ("Unknown_user") to maintain dataset completeness. After handling duplicates and missing values, the dataset was rechecked to confirm that the cleaning process was successful. These preprocessing steps improved the overall quality, consistency, and reliability of the dataset for further analysis.
+
+Exploratory Data Analysis (EDA)
+
+After completing the data cleaning process, Exploratory Data Analysis (EDA) was performed to better understand the characteristics and distribution of the dataset. Descriptive statistical techniques were used to summarize the data and identify key patterns. This included examining measures such as mean, minimum, maximum, and standard deviation for relevant numerical variables.
+
+Visualizations were also used to explore the dataset more effectively and identify trends or irregularities. Through this process, the structure of the social media dataset became clearer, allowing for a deeper understanding of the data. The analysis helped reveal patterns, detect possible outliers, and highlight relationships within the dataset. Overall, EDA provided valuable insights and prepared the cleaned dataset for further analysis or potential modeling tasks.
+
+Insights
+After performing data cleaning and exploratory checks on the social media dataset, several important observations were identified.
+
+First, the dataset initially contained duplicate user records based on the user_id column. Since user_id should uniquely identify each user, these duplicate entries could lead to inaccurate analysis. After detecting these duplicates, they were removed to ensure that each user appears only once in the dataset.
+
+Second, the dataset contained missing values in the username column. Instead of deleting these records and losing potentially useful data, the missing values were replaced with a placeholder value "Unknown_user". This ensured that the dataset remained complete while maintaining consistency in the column.
+
+After completing these preprocessing steps, the dataset became cleaner, more structured, and reliable for analysis. Each record now represents a unique user, and missing values in critical columns have been handled appropriately.
